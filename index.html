@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="flex flex-col sm:flex-row  justify-between max-w-[1024px] mx-auto mt-5">
+
+        
+              <div class="w-full sm:w-[70%]">
+                  <div class="flex items-center justify-center flex-col mt-5">
+            <h1 class="text-[30px] text-red-600 font-semibold">StayEase</h1>
+            <p class="text-[14px] text-gray-900">Premium Hotel Booking Platform</p>
+        </div>
+
+        <div class="border rounded-sm px-5 py-5 mt-10">
+            <div>
+                <h1 class="text-[20px] font-bold">Find Your Perfect Stay</h1>
+                <p class="text-[12px] font-semibold text-gray-600">Search and filter hotels by location and category</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-4 mt-2">
+                <div>
+                    <h1 class="text-[12px] font-semibold">Search City</h1>
+                    <input type="text" placeholder="Enter city name..." class="border mt-1 px-1 py-1 rounded-md">
+                </div>
+                <div>
+                    <h1 class="text-[12px] font-semibold">Room Category</h1>
+                    <input type="text" placeholder="" class="border mt-1 px-1 py-1 rounded-md">
+                    </div>
+
+                 <div class="mt-6">
+                <button class="bg-red-600 text-white px-10 py-1 rounded-md">Search Rooms</button>
+            </div>
+                </div>
+            </div>
+
+  <div class="max-w-[1024px] mx-auto mt-5">
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+    <!-- 1st card -->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Cox's Bazer</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-2 font-semibold rounded-xl">Standard</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">3,000</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">Sea View Standard</p>
+        <h2 class="text-[14px] text-gray-600">Cox's Bazer</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 2nd card-->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Bandarban</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-4 font-semibold rounded-xl">Deluxe</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">5,000</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">Mountain Deluxe</p>
+        <h2 class="text-[14px] text-gray-600">Bandarban</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+    <!-- 3rd card-->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Dhaka</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-4 font-semibold rounded-xl">Suite</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">8,000</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">City Center Suite</p>
+        <h2 class="text-[14px] text-gray-600">Dhaka</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+    <div class="max-w-[1024px] mx-auto mt-5 mb-10">
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+    <!-- 1st card -->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Sylhet</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-4 font-semibold rounded-xl">Deluxe</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">5,500</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">Luxury Deluxe</p>
+        <h2 class="text-[14px] text-gray-600">Sylhet</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 2nd card-->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Chattogram</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-2 font-semibold rounded-xl">Standard</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">2,500</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">Budget Standard</p>
+        <h2 class="text-[14px] text-gray-600">Chattogram</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+    <!-- 3rd card-->
+    <div class="w-full bg-gray-300 p-4 rounded" onclick="handClick (this)">
+      <div class="flex flex-col gap-2 items-center">
+        <i class="fa-solid fa-location-dot text-[40px]"></i>
+        <h1 class="font-semibold">Dhaka</h1>
+      </div>
+      <div class="mt-5">
+        <div class="flex justify-between">
+          <h1 class="text-[12px] flex items-center bg-yellow-300 px-4 font-semibold rounded-xl">Suite</h1>
+          <div class="flex items-center text-[15px]">
+            <i class="fa-solid fa-bangladeshi-taka-sign text-red-700 mr-1"></i>
+            <p class="text-[20px] font-bold">12,000</p>
+          </div>
+        </div>
+        <p class="text-[18px] font-bold">Presidential Suite</p>
+        <h2 class="text-[14px] text-gray-600">Dhaka</h2>
+        <button class="w-full mt-4 py-2 rounded-md bg-red-600 text-white">Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+              </div>
+
+     <div class="w-full sm:w-[30%] mt-31 ml-2 bg-gray-300 px-4 py-2 mb-10">
+        <div class="flex justify-between">
+            <h1>Selected Rooms</h1>
+            <p class="bg-red-600 text-white rounded-xl px-2">0 items</p>
+        </div>
+
+        <div class="flex flex-col items-center justify-center gap-2 mt-15">
+  <ol id="nameList" class="border-b-2 gap-2 mb-4 pl-2 w-full"></ol>
+      <div id="roomSection" class="flex flex-col items-center justify-center gap-2 mt-15">
+    <i class="fa-solid fa-location-dot text-[40px]"></i>
+    <h1 class="text-gray-600 font-bold">No rooms selected yet</h1>
+    <p class="text-[12px]">Brows rooms above to get started</p>
+  </div>
+  </div>
+  <div id="couponSection" class="mt-4">
+  <input type="text" id="coupon" placeholder="Enter coupon code" class="border border px-2 py-1 rounded w-full mb-2">
+  <button id="applyBtn" class="bg-blue-600 border-none text-white px-4 py-1 rounded w-full">Apply</button>
+</div>
+
+  <ul class="mt-2">
+    <li class="flex justify-between">
+        Discount :
+        <span class="text-red-600">0%</span>
+    </li>
+    <li class="flex justify-between">
+        <span class="font-bold">Total :</span>
+        <span id="totalAmount" class="text-red-600 text-[18px] flex items-center"><i class="fa-solid fa-bangladeshi-taka-sign text-[14px] text-red-600 flex items-center"></i>0</span>
+    </li>
+  </ul>
+  <button id="purchaseBtn" class="bg-red-600 text-white px-4 py-1 rounded mt-4 w-full">Purchase</button>
+  
+
+          
+   
+ </div>
+ </section>
+
+    <script src="index.js"></script>
+</body>
+</html>
